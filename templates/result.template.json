@@ -1,0 +1,24 @@
+{
+  "case_id": "case-XXXX",
+  "status": "ok",
+  "sources": [],
+  "uncertainty": [],
+  "change_records": [],
+  "summary": { "segments": 0, "translated": 0, "terms": 0, "unsure": 0 },
+  "verification_counts": {
+    "segments": 0, "translated": 0, "terms": 0, "unsure": 0,
+    "fail": 0, "warn": 0, "confirm": 0
+  },
+  "<output_contract 字段按字段名语义填充真实值>": "…（示例：translated_text / bilingual_alignment / term_table / verification；无法计算的字段显式 null）",
+  "contract_check": {
+    "contract_total": 0,
+    "contract_covered": 0,
+    "contract_missing": [],
+    "mapping": {}
+  },
+  "artifacts": {
+    "bilingual": "bilingual.md",
+    "term_table": "term_table.csv",
+    "verification_report": "verification_report.md"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "case_id": "demo-translation-001",
+  "output_contract": {
+    "translated_text": "string",
+    "bilingual_alignment": "list",
+    "term_table": "list",
+    "verification": "list"
+  }
+}
